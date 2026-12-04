@@ -1,15 +1,15 @@
 {
   "id": "zarr-timeseries-viewer",
   "name": "Zarr Time Series Viewer",
-  "version": "0.7.11",
+  "version": "0.8.0",
   "description": "Load multiple local or remote Zarr time-series cubes, discover their variables and labelled dimensions, keep selections as GeoLibre layers, and explore or export pixel histories.",
   "author": "Joao Pereira",
   "homepage": "https://github.com/JPPereira93/geolibre-zarr-timeseries-viewer",
   "repository": "https://github.com/JPPereira93/geolibre-zarr-timeseries-viewer",
   "manifestUrl": "plugins/zarr-timeseries-viewer/plugin.json",
   "source": {
-    "url": "https://github.com/JPPereira93/geolibre-zarr-timeseries-viewer/releases/download/v0.7.11/zarr-timeseries-viewer-0.7.11.zip",
-    "sha256": "44dc4e4afad48fa4430b17f1e6d7baecd35d598b526b99ef57fce01a7e3d5e2c"
+    "url": "https://github.com/JPPereira93/geolibre-zarr-timeseries-viewer/releases/download/v0.8.0/zarr-timeseries-viewer-0.8.0.zip",
+    "sha256": "1052d78dc80a02ad3c4ed6da3ae0d2f27da918b6ce34db3ea7fb5fdf02451f03"
   },
   "categories": ["Raster", "Visualization", "Data"],
   "minGeoLibreVersion": "3.3.0",
