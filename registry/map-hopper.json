@@ -1,0 +1,17 @@
+{
+  "id": "map-hopper",
+  "name": "Map Hopper",
+  "version": "0.1.0",
+  "description": "Open the current map extent in other map applications via URL parameters.",
+  "author": "Bartłomiej Staroń",
+  "homepage": "https://github.com/tlomiej/map-hopper",
+  "repository": "https://github.com/tlomiej/map-hopper",
+  "issues": "https://github.com/tlomiej/map-hopper/issues",
+  "manifestUrl": "plugins/map-hopper/plugin.json",
+  "source": {
+    "url": "https://github.com/tlomiej/map-hopper/releases/download/v0.1.0/map-hopper-0.1.0.zip",
+    "sha256": "6b21eef37bfb0a6553963c8d41c5bbd587b044e1444555302a96f5cb4a978076"
+  },
+  "categories": ["Utilities"],
+  "minGeoLibreVersion": "0.9.0"
+}
