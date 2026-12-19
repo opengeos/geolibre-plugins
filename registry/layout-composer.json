@@ -1,8 +1,8 @@
 {
   "id": "layout-composer",
   "name": "Layout Composer",
-  "version": "1.13.0",
-  "description": "Cartographic print layout designer: 122 map templates (thematic standard sheets A4 to A0, city posters, 20 map styles) plus your own, QGIS-style layer styling with palettes, custom gradients, labels and per-layer effects written back to the GeoLibre map, item effects, a legend panel and an icon library, map frames with locked scale and DMS/DD/UTM grids, a ribbon (Add, Draw, Style, View), attribute tables, Plotly charts, Mermaid, LaTeX, color bars, light, gray and dark themes, QGIS .qpt import/export, and PNG/PDF/vector PDF/GeoPDF/SVG export with a live preview.",
+  "version": "1.15.0",
+  "description": "Cartographic print layout designer: Data View and Layout View, the map scale in the status bar, items that follow the page size, 122 map templates (thematic standard sheets A4 to A0, city posters, 20 map styles) plus your own, QGIS-style layer styling with palettes, custom gradients, labels and per-layer effects written back to the GeoLibre map, legends with QGIS-style patch shapes and frame-only entries, item effects, an icon library, map frames with locked scale and DMS/DD/UTM grids, GeoLibre catalogue basemaps, attribute tables, Plotly charts, Mermaid, LaTeX, color bars, light, gray and dark themes, QGIS .qpt import/export, and PNG/PDF/vector PDF/GeoPDF/SVG export with a live preview.",
   "author": "Defani Arman Alfitriansyah",
   "homepage": "https://github.com/Defani/Layout-Composer",
   "repository": "https://github.com/Defani/Layout-Composer",
@@ -10,13 +10,13 @@
   "license": "MIT",
   "manifestUrl": "plugins/layout-composer/plugin.json",
   "source": {
-    "url": "https://github.com/Defani/Layout-Composer/releases/download/v1.13.0/layout-composer-1.13.0.zip",
-    "sha256": "b696879ebce12d0450a09a8ea11d0f5024f190b28f2a70d699b67b8dfddbd4b8"
+    "url": "https://github.com/Defani/Layout-Composer/releases/download/v1.15.0/layout-composer-1.15.0.zip",
+    "sha256": "79ecea6c8a03ec9edbfa0e0c4beb589e407ff06379cc550cb5d4db861b56b5ba"
   },
   "screenshots": [
     {
       "path": "screenshots/overview.jpg",
-      "caption": "The Layout Composer 1.13 workspace: Add ribbon, Contents grouped by kind, and a thematic map sheet"
+      "caption": "The Layout Composer workspace: Data View and Layout View, Contents, and a portrait A4 thematic sheet with the SK 399 zonation colours"
     },
     {
       "path": "screenshots/templates.jpg",
@@ -24,7 +24,7 @@
     },
     {
       "path": "screenshots/layer-styling.jpg",
-      "caption": "QGIS-style layer styling: symbology, custom palettes, labels and layer effects"
+      "caption": "QGIS-style layer styling: symbology library, custom palettes, labels and layer effects"
     },
     {
       "path": "screenshots/city-poster.jpg",
