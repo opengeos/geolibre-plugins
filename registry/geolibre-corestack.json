@@ -1,0 +1,24 @@
+{
+  "id": "geolibre-corestack",
+  "name": "CoRE Stack Watersheds & Gazetteer",
+  "version": "0.1.1",
+  "description": "CoRE Stack India watershed explorer & pan-India 9-script fuzzy gazetteer via api-doc.core-stack.org and geoserver.core-stack.org: search villages, micro-watersheds (MWS), tehsils, PINs, Plus Codes, DIGIPINs, and CS-* handles; load watershed & WMS layers; enrich vector layers with olc/digipin/cs_handle columns; and share ?cs_code= deep links.",
+  "author": "Amit Kumar",
+  "homepage": "https://github.com/amitportal/geolibre-plugin-corestack",
+  "repository": "https://github.com/amitportal/geolibre-plugin-corestack",
+  "issues": "https://github.com/amitportal/geolibre-plugin-corestack/issues",
+  "license": "MIT",
+  "manifestUrl": "plugins/geolibre-corestack/plugin.json",
+  "source": {
+    "url": "https://github.com/amitportal/geolibre-plugin-corestack/releases/download/v0.1.1/geolibre-corestack-0.1.1.zip",
+    "sha256": "bf454b82a21a43456bba99ec220ae73552a8c30fe31e306b48cfc16a41ee8855"
+  },
+  "categories": ["Hydrology", "Data", "Ecology", "Utilities"],
+  "minGeoLibreVersion": "3.0.0",
+  "publishableSettings": [
+    "apiBaseUrl",
+    "geoserverWmsUrl",
+    "defaultScope",
+    "enrichCodesOnLoad"
+  ]
+}
