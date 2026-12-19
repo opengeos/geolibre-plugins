@@ -1,0 +1,19 @@
+{
+  "id": "geolibre-digipin",
+  "name": "DIGIPIN Grid & Search",
+  "version": "0.1.1",
+  "description": "India Post DIGIPIN 4x4 hierarchical grid overlay (Levels L1-L10, ~3.8 m), optional planetary G- extension, instant offline DIGIPIN & coordinate search (with Indic numerals & DMS), click-to-inspect, GeoJSON/CSV export, ?digipin= deep links, and AI Assistant tools across MapLibre, Mapbox, Cesium, and ArcGIS.",
+  "author": "Amit Kumar",
+  "homepage": "https://github.com/amitportal/geolibre-plugin-digipin",
+  "repository": "https://github.com/amitportal/geolibre-plugin-digipin",
+  "issues": "https://github.com/amitportal/geolibre-plugin-digipin/issues",
+  "license": "MIT",
+  "manifestUrl": "plugins/geolibre-digipin/plugin.json",
+  "source": {
+    "url": "https://github.com/amitportal/geolibre-plugin-digipin/releases/download/v0.1.1/geolibre-digipin-0.1.1.zip",
+    "sha256": "025bd5bd5a27c6bb27bf29f293df1231e34612b299d9a0b48b308348dbcf338c"
+  },
+  "categories": ["Utilities", "Cartography", "Vector"],
+  "minGeoLibreVersion": "3.0.0",
+  "publishableSettings": true
+}
