@@ -1,8 +1,8 @@
 {
   "id": "layout-composer",
   "name": "Layout Composer",
-  "version": "1.11.0",
-  "description": "Cartographic print layout designer: map frames with locked scale, custom shapes and per-frame layers, DMS/DD/UTM grids, a Word-style ribbon (Insert / Format / Table / Map Frame / Grid tabs), legends for vector, raster and tile layers, attribute tables, Plotly charts (21 kinds), Mermaid diagrams, HTML blocks, a Symbol dialog, matplotlib-style color bars, LaTeX, Google Fonts and Material Symbols, QGIS .qpt import/export, and PNG/PDF/vector PDF/GeoPDF/SVG export.",
+  "version": "1.15.1",
+  "description": "Cartographic print layout designer: Data View and Layout View, the map scale in the status bar, items that follow the page size, 122 map templates (thematic standard sheets A4 to A0, city posters, 20 map styles) plus your own, QGIS-style layer styling with palettes, custom gradients, labels and per-layer effects written back to the GeoLibre map, legends with QGIS-style patch shapes and frame-only entries, item effects, an icon library, map frames with locked scale and DMS/DD/UTM grids, GeoLibre catalogue basemaps, attribute tables, Plotly charts, Mermaid, LaTeX, color bars, light, gray and dark themes, QGIS .qpt import/export, and PNG/PDF/vector PDF/GeoPDF/SVG export with a live preview.",
   "author": "Defani Arman Alfitriansyah",
   "homepage": "https://github.com/Defani/Layout-Composer",
   "repository": "https://github.com/Defani/Layout-Composer",
@@ -10,27 +10,37 @@
   "license": "MIT",
   "manifestUrl": "plugins/layout-composer/plugin.json",
   "source": {
-    "url": "https://github.com/Defani/Layout-Composer/releases/download/v1.11.0/layout-composer-1.11.0.zip",
-    "sha256": "17658bef8db92daaf60b2286ecf676f72076d3625a9fbf5b9fd600f6c825c2e1"
+    "url": "https://github.com/Defani/Layout-Composer/releases/download/v1.15.1/layout-composer-1.15.1.zip",
+    "sha256": "2fa745d4af04249dd4a918948a0cf670617a21caf05f894911cb0311f0424948"
   },
   "screenshots": [
     {
       "path": "screenshots/overview.jpg",
-      "caption": "The Layout Composer 1.11 workspace: Insert ribbon, a map frame with a coordinate grid, legend, scale bar and north arrow"
+      "caption": "The Layout Composer workspace: Data View and Layout View, Contents, and a portrait A4 thematic sheet with the SK 399 zonation colours"
     },
     {
-      "path": "screenshots/example-map.jpg",
-      "caption": "Slope map of Kuningan Regency, West Java, exported from Layout Composer"
+      "path": "screenshots/templates.jpg",
+      "caption": "Template library: thematic sheets, city posters and 20 map styles, with search and categories"
     },
     {
-      "path": "screenshots/data.png",
-      "caption": "Attribute table and charts built from a layer's features"
+      "path": "screenshots/layer-styling.jpg",
+      "caption": "QGIS-style layer styling: symbology library, custom palettes, labels and layer effects"
     },
     {
-      "path": "screenshots/map-frames.png",
-      "caption": "Shaped map frames, image mask, and a legend with tile and raster layers"
+      "path": "screenshots/city-poster.jpg",
+      "caption": "A city poster template with a circular map, title and coordinates"
+    },
+    {
+      "path": "screenshots/export.jpg",
+      "caption": "Full-window export with settings and a live preview"
+    },
+    {
+      "path": "screenshots/dark.jpg",
+      "caption": "Dark theme"
     }
   ],
-  "categories": ["Cartography"],
+  "categories": [
+    "Cartography"
+  ],
   "minGeoLibreVersion": "0.9.0"
 }
