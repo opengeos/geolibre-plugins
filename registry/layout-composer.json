@@ -1,7 +1,7 @@
 {
   "id": "layout-composer",
   "name": "Layout Composer",
-  "version": "1.15.0",
+  "version": "1.15.1",
   "description": "Cartographic print layout designer: Data View and Layout View, the map scale in the status bar, items that follow the page size, 122 map templates (thematic standard sheets A4 to A0, city posters, 20 map styles) plus your own, QGIS-style layer styling with palettes, custom gradients, labels and per-layer effects written back to the GeoLibre map, legends with QGIS-style patch shapes and frame-only entries, item effects, an icon library, map frames with locked scale and DMS/DD/UTM grids, GeoLibre catalogue basemaps, attribute tables, Plotly charts, Mermaid, LaTeX, color bars, light, gray and dark themes, QGIS .qpt import/export, and PNG/PDF/vector PDF/GeoPDF/SVG export with a live preview.",
   "author": "Defani Arman Alfitriansyah",
   "homepage": "https://github.com/Defani/Layout-Composer",
@@ -10,8 +10,8 @@
   "license": "MIT",
   "manifestUrl": "plugins/layout-composer/plugin.json",
   "source": {
-    "url": "https://github.com/Defani/Layout-Composer/releases/download/v1.15.0/layout-composer-1.15.0.zip",
-    "sha256": "79ecea6c8a03ec9edbfa0e0c4beb589e407ff06379cc550cb5d4db861b56b5ba"
+    "url": "https://github.com/Defani/Layout-Composer/releases/download/v1.15.1/layout-composer-1.15.1.zip",
+    "sha256": "2fa745d4af04249dd4a918948a0cf670617a21caf05f894911cb0311f0424948"
   },
   "screenshots": [
     {
