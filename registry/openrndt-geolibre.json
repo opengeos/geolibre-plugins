@@ -1,7 +1,7 @@
 {
   "id": "openrndt-geolibre",
   "name": "RNDT catalogue",
-  "version": "0.5.5",
+  "version": "0.5.6",
   "description": "Search the Italian national catalogue of spatial data (RNDT) and add its WMS, WMTS and WFS services to the map.",
   "author": "onData",
   "homepage": "https://github.com/ondata/openrndt-geolibre",
@@ -10,8 +10,8 @@
   "license": "MIT",
   "manifestUrl": "plugins/openrndt-geolibre/plugin.json",
   "source": {
-    "url": "https://github.com/ondata/openrndt-geolibre/releases/download/v0.5.5/openrndt-geolibre-0.5.5.zip",
-    "sha256": "233996e914d89e82088351f87e99fafc7ee4484a3fab00609cfd8383154c7055"
+    "url": "https://github.com/ondata/openrndt-geolibre/releases/download/v0.5.6/openrndt-geolibre-0.5.6.zip",
+    "sha256": "bffc09ff88ad63551bdc4b327a4f3c5a95ce52751289a56feb171c010146dabe"
   },
   "categories": ["Data"],
   "publishableSettings": true,
