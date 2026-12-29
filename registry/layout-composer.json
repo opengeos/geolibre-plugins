@@ -1,8 +1,8 @@
 {
   "id": "layout-composer",
   "name": "Layout Composer",
-  "version": "1.15.1",
-  "description": "Cartographic print layout designer: Data View and Layout View, the map scale in the status bar, items that follow the page size, 122 map templates (thematic standard sheets A4 to A0, city posters, 20 map styles) plus your own, QGIS-style layer styling with palettes, custom gradients, labels and per-layer effects written back to the GeoLibre map, legends with QGIS-style patch shapes and frame-only entries, item effects, an icon library, map frames with locked scale and DMS/DD/UTM grids, GeoLibre catalogue basemaps, attribute tables, Plotly charts, Mermaid, LaTeX, color bars, light, gray and dark themes, QGIS .qpt import/export, and PNG/PDF/vector PDF/GeoPDF/SVG export with a live preview.",
+  "version": "1.17.0",
+  "description": "Print layout and map poster designer. Data View and Layout View, 122 map templates, layer styling written back to the map, live map frames with grids, insets, globe and flat world projections, legends, 18 color bar shapes, scale bars, tables, charts, drawing and pen tools, gradients and hatches for every item and the page, image crop and SVG recoloring, a map design check, and export to PNG, JPG, PDF, vector PDF, GeoPDF and SVG with pixel size, quality and file size.",
   "author": "Defani Arman Alfitriansyah",
   "homepage": "https://github.com/Defani/Layout-Composer",
   "repository": "https://github.com/Defani/Layout-Composer",
@@ -10,13 +10,13 @@
   "license": "MIT",
   "manifestUrl": "plugins/layout-composer/plugin.json",
   "source": {
-    "url": "https://github.com/Defani/Layout-Composer/releases/download/v1.15.1/layout-composer-1.15.1.zip",
-    "sha256": "2fa745d4af04249dd4a918948a0cf670617a21caf05f894911cb0311f0424948"
+    "url": "https://github.com/Defani/Layout-Composer/releases/download/v1.17.0/layout-composer-1.17.0.zip",
+    "sha256": "64251272753fc5ec13c47c49bfcb5afaf8dabfe9f3171e4a6d409c621cbcb171"
   },
   "screenshots": [
     {
       "path": "screenshots/overview.jpg",
-      "caption": "The Layout Composer workspace: Data View and Layout View, Contents, and a portrait A4 thematic sheet with the SK 399 zonation colours"
+      "caption": "The Layout Composer workspace: Data View and Layout View, layers, and a portrait A4 thematic sheet"
     },
     {
       "path": "screenshots/templates.jpg",
@@ -27,20 +27,10 @@
       "caption": "QGIS-style layer styling: symbology library, custom palettes, labels and layer effects"
     },
     {
-      "path": "screenshots/city-poster.jpg",
-      "caption": "A city poster template with a circular map, title and coordinates"
-    },
-    {
       "path": "screenshots/export.jpg",
       "caption": "Full-window export with settings and a live preview"
-    },
-    {
-      "path": "screenshots/dark.jpg",
-      "caption": "Dark theme"
     }
   ],
-  "categories": [
-    "Cartography"
-  ],
+  "categories": ["Cartography"],
   "minGeoLibreVersion": "0.9.0"
 }
