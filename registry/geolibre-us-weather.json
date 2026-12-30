@@ -1,0 +1,37 @@
+{
+  "id": "geolibre-us-weather",
+  "name": "US Weather Alerts & Forecasts",
+  "version": "0.1.0",
+  "description": "Live US National Weather Service alerts on the map, and a forecast for any point you click. For informational purposes only. Not for life-safety decisions.",
+  "author": "Bailey Simrell",
+  "homepage": "https://github.com/BaileySimrell/geolibre-us-weather",
+  "repository": "https://github.com/BaileySimrell/geolibre-us-weather",
+  "issues": "https://github.com/BaileySimrell/geolibre-us-weather/issues",
+  "license": "MIT",
+  "manifestUrl": "plugins/geolibre-us-weather/plugin.json",
+  "source": {
+    "url": "https://github.com/BaileySimrell/geolibre-us-weather/releases/download/v0.1.0/geolibre-us-weather-0.1.0.zip",
+    "sha256": "265b81631f824106c60575977692afb7521edd5f8e40cd9901818370f26f4a55"
+  },
+  "categories": ["Climate", "Data", "Visualization"],
+  "minGeoLibreVersion": "3.13.0",
+  "publishableSettings": ["v", "settings", "point", "layerId"],
+  "screenshots": [
+    {
+      "path": "screenshots/1-alerts-map.jpg",
+      "caption": "Active National Weather Service alerts across the western and central United States, coloured by hazard, with the alert list grouped by type"
+    },
+    {
+      "path": "screenshots/2-point-forecast.jpg",
+      "caption": "Forecast for a clicked point (Dodge City, Kansas): the alert in effect there, current conditions from the nearest station and the hourly temperature chart"
+    },
+    {
+      "path": "screenshots/3-alert-detail.jpg",
+      "caption": "Details of a Winter Storm Warning in Kansas: severity, timing, issuing office and affected counties, with the map zoomed to the alert area"
+    },
+    {
+      "path": "screenshots/4-severity-dark.jpg",
+      "caption": "Alerts coloured by severity in the dark theme, with the severity legend and the alerts layer in the Layers panel"
+    }
+  ]
+}

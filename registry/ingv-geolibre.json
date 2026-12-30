@@ -1,7 +1,7 @@
 {
   "id": "ingv-geolibre",
   "name": "INGV Earthquakes",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "description": "Search the INGV earthquake catalogue (Italy) and show the events on the map.",
   "author": "onData",
   "homepage": "https://github.com/ondata/ingv-geolibre",
@@ -10,8 +10,8 @@
   "license": "MIT",
   "manifestUrl": "plugins/ingv-geolibre/plugin.json",
   "source": {
-    "url": "https://github.com/ondata/ingv-geolibre/releases/download/v0.5.0/ingv-geolibre-0.5.0.zip",
-    "sha256": "6a86c7e69a5785119b2cb37e319f47f790af6e0cad96271c15205ea47f4e2dda"
+    "url": "https://github.com/ondata/ingv-geolibre/releases/download/v0.5.1/ingv-geolibre-0.5.1.zip",
+    "sha256": "73704da29e4993653ae435164f731113e85ae5d276f3a9a72e7c963f5d6d65e5"
   },
   "categories": ["Data"],
   "minGeoLibreVersion": "3.4.0",

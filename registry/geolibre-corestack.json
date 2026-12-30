@@ -1,0 +1,47 @@
+{
+  "id": "geolibre-corestack",
+  "name": "CoRE Stack Explorer",
+  "version": "0.5.0",
+  "description": "Direct zero-API-key socio-ecological watershed explorer for 643 Indian blocks on CoRE Stack STAC: 6 Guided NRM Methodology Bundles, 9-script Indic fuzzy search, Plus Code/DIGIPIN/CS-* handles, site meaning & 2017-2024 LULC trajectories, 60 FPS GPU water-flow & DEM raindrop elevation profiles, coupled fortnightly & seasonal time-series playback, 3D extruded choropleths, watershed stress diagnostics, NRM site suitability, Overture context, and printable A4 Gram Sabha DPR reports.",
+  "author": "Amit Kumar",
+  "homepage": "https://github.com/amitportal/geolibre-plugin-corestack",
+  "repository": "https://github.com/amitportal/geolibre-plugin-corestack",
+  "issues": "https://github.com/amitportal/geolibre-plugin-corestack/issues",
+  "license": "AGPL-3.0-or-later",
+  "manifestUrl": "plugins/geolibre-corestack/plugin.json",
+  "source": {
+    "url": "https://github.com/amitportal/geolibre-plugin-corestack/releases/download/v0.5.0/geolibre-corestack-0.5.0.zip",
+    "sha256": "c1e9fc0bfeb556ba767367af0828c94a65ec1861968706444a81ae440694e4c0"
+  },
+  "categories": ["Hydrology", "Data", "Ecology", "Visualization"],
+  "minGeoLibreVersion": "3.0.0",
+  "publishableSettings": [
+    "stacRootUrl",
+    "stacMirrorUrl",
+    "stacApiUrl",
+    "apiBaseUrl",
+    "defaultScope",
+    "enrichCodesOnLoad",
+    "clipVectorsToViewport",
+    "includeLiveStacApiUnion",
+    "activeBlockSlug"
+  ],
+  "screenshots": [
+    {
+      "path": "screenshots/01_3d_choropleth.webp",
+      "caption": "3D extruded micro-watershed choropleth skyline (rainfed Single-Kharif %) with live histogram and Top-5 rankings in Masalia Block, Jharkhand."
+    },
+    {
+      "path": "screenshots/02_3d_deltag.webp",
+      "caption": "3D extruded fortnightly groundwater DeltaG pumping overdraft and monsoon recharge playback with clickable Floating Studio hydrograph."
+    },
+    {
+      "path": "screenshots/03_raindrop_studio.webp",
+      "caption": "DEM D8 raindrop tracer and hover-synced elevation profile over 30 m CLART recharge classes and 60 FPS animated water currents."
+    },
+    {
+      "path": "screenshots/04_lulc_swipe.webp",
+      "caption": "One-click GeoLibre Split-Swipe comparing 10 m IndiaSAT Land Use Land Cover (2017 vs 2024) directly from CoRE Stack STAC."
+    }
+  ]
+}
